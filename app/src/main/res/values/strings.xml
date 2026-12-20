@@ -1,0 +1,31 @@
+<resources>
+    <string name="app_name">Car Fire Battle</string>
+    <string name="title_pro_edition">PRO EDITION</string>
+    <string name="title_tagline">ARCADE VEHICLE COMBAT</string>
+    <string name="action_start_race">START RACE</string>
+    <string name="action_play_again">PLAY AGAIN</string>
+    <string name="action_resume">RESUME</string>
+    <string name="action_restart">RESTART</string>
+    <string name="action_quit">MAIN MENU</string>
+    <string name="label_score">SCORE</string>
+    <string name="label_best">BEST</string>
+    <string name="label_level">LVL</string>
+    <string name="label_health">HP</string>
+    <string name="label_fire">FIRE</string>
+    <string name="label_boost">BOOST</string>
+    <string name="label_paused">PAUSED</string>
+    <string name="label_game_over">WRECKED</string>
+    <string name="label_new_record">NEW BEST</string>
+    <string name="label_destroyed">KILLS</string>
+    <string name="label_missions">MISSIONS</string>
+    <string name="label_garage">CHASSIS</string>
+    <string name="desc_left">Steer left</string>
+    <string name="desc_right">Steer right</string>
+    <string name="desc_fire">Fire turret</string>
+    <string name="desc_boost">Activate nitro boost</string>
+    <string name="desc_pause">Pause game</string>
+    <string name="desc_sound_on">Mute sound</string>
+    <string name="desc_sound_off">Unmute sound</string>
+    <string name="desc_hero_banner">Cyberpunk night highway with armed crimson sports car</string>
+    <string name="hint_drag_steer">Drag on road or use buttons • Hold FIRE &amp; BOOST</string>
+</resources>
